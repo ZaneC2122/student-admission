@@ -1,7 +1,7 @@
 #pragma once
 #include <iostream>
 using namespace std;
-enum struct Gender
+enum Gender
 {
     Male,
     Female,
